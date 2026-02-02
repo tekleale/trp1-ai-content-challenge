@@ -1,0 +1,84 @@
+# === Credentials & Secrets (CRITICAL) ===
+.env
+.credentials/
+*.pem
+*.key
+*credentials*.json
+*secret*
+client_secrets.json
+token.json
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# === Virtual Environments ===
+.venv/
+venv/
+ENV/
+env/
+
+# === Package Manager ===
+uv.lock
+
+# === IDE & Editor ===
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# === Generated Content (large files) ===
+output/
+exports/
+data/
+*.mp3
+*.mp4
+*.wav
+*.webm
+*.avi
+*.mov
+*.zip
+Archive.zip
+
+# === Legacy Code (deprecated) ===
+legacy/
+
+# === Testing & Coverage ===
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# === Logs & Temp ===
+*.log
+logs/
+tmp/
+temp/
+
+ffmpeg-8.0.1-full_build/
+ffmpeg/
+
+
+# === Agent Brain (conversation artifacts) ===
+.gemini/
